@@ -2,6 +2,7 @@
 
 **Aplicación de biblioteca para practicar clientes, autores, libros y transacciones con C# y MySQL.**
 
+![Tecnología · C# + MySQL](https://img.shields.io/badge/Tecnolog%C3%ADa-C%23%20%2B%20MySQL-34465A?style=flat-square)
 [![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/Library-CSharp-MySQL)
 
 [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
